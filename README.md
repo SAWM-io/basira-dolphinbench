@@ -13,7 +13,7 @@ for each simulated user.
 
 | Memory | Morgan | Alex | Riley | Total (of 600) | Cost | Median test latency | Run by |
 |---|---:|---:|---:|---:|---:|---:|---|
-| **SAWM & Basira** | **172** | **168** | **165** | **505 (84.2%)** | $798.82 ¹ | 75.6 s | SAWM |
+| **SAWM & Basira** | **172** | **168** | **165** | **505 (84.2%)** | $187.54 ¹ | 75.6 s | SAWM |
 | past.dev | 173 | 148 | 169 | 490 (81.7%) | $196.72 | 51.6 s | past.dev |
 | Mem0 | 156 | 132 | 136 | 424 (70.7%) | $96.21 | 37.7 s | Mem0 (official) |
 | Hindsight | 144 | 127 | 146 | 417 (69.5%) | $84.65 | 55.3 s | Mem0 (official) |
@@ -82,15 +82,18 @@ Two results used their own agents instead of Hermes: past.dev reports 520 and Gr
 
 ## Cost
 
-The agent model cost $798.82: $725.67 for ingestion and $73.15 for the 600 tests ($0.122 per test). During ingestion,
+The agent model cost $187.54: $170.47 for ingestion and $17.07 for the 600 tests ($0.028 per test). During ingestion,
 Hermes replies to each of the 13,539 history messages. Ingestion was run once for both passes. Basira's own
 processing runs on our servers and is not included.
 
+These figures price the recorded tokens at OpenAI's list price for `gpt-5.6-luna`, per million tokens: $0.20 input,
+$0.02 cached input, $0.25 cache write and $1.20 output.
+
 | User | Ingestion | Tests, first pass | Tests, second pass | Median latency, first pass | Median latency, second pass |
 |---|---:|---:|---:|---:|---:|
-| Morgan | $74.27 | $19.03 | $24.24 | 42.4 s | 67.4 s |
-| Alex | $294.58 | $17.86 | $21.77 | 48.0 s | 75.5 s |
-| Riley | $356.82 | $19.27 | $27.15 | 56.2 s | 85.6 s |
+| Morgan | $17.00 | $4.44 | $5.69 | 42.4 s | 67.4 s |
+| Alex | $69.33 | $4.11 | $5.03 | 48.0 s | 75.5 s |
+| Riley | $84.14 | $4.49 | $6.35 | 56.2 s | 85.6 s |
 
 ## Files
 

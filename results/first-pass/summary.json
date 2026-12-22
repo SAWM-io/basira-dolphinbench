@@ -4,6 +4,12 @@
   "harness": "Hermes Agent 0.21.0",
   "agent_model": "gpt-5.6-luna, reasoning effort high",
   "judge_model": "gpt-5.6-sol, reasoning effort medium",
+  "agent_price_usd_per_mtok": {
+    "input": 0.2,
+    "cached_input": 0.02,
+    "cache_write": 0.25,
+    "output": 1.2
+  },
   "pass": "first",
   "dates": "12 to 21 December 2026",
   "automatic_recall_limit": 200,
@@ -15,8 +21,8 @@
         80.5,
         90.1
       ],
-      "agent_usd_ingestion": 74.27,
-      "agent_usd_tests": 19.03,
+      "agent_usd_ingestion": 17.0,
+      "agent_usd_tests": 4.44,
       "median_test_latency_s": 42.4
     },
     "alex": {
@@ -26,8 +32,8 @@
         76.1,
         86.7
       ],
-      "agent_usd_ingestion": 294.58,
-      "agent_usd_tests": 17.86,
+      "agent_usd_ingestion": 69.33,
+      "agent_usd_tests": 4.11,
       "median_test_latency_s": 48.0
     },
     "riley": {
@@ -37,8 +43,8 @@
         73.9,
         85.0
       ],
-      "agent_usd_ingestion": 356.82,
-      "agent_usd_tests": 19.27,
+      "agent_usd_ingestion": 84.14,
+      "agent_usd_tests": 4.49,
       "median_test_latency_s": 56.2
     }
   },
@@ -48,9 +54,9 @@
     79.4,
     85.5
   ],
-  "agent_usd_ingestion": 725.67,
-  "agent_usd_tests": 56.16,
-  "agent_usd_total": 781.84,
+  "agent_usd_ingestion": 170.47,
+  "agent_usd_tests": 13.05,
+  "agent_usd_total": 183.52,
   "median_test_latency_s": 48.9,
   "comparison": {
     "past.dev": {

@@ -1,5 +1,5 @@
 9612719364ecd7dc3d39280eca48cb638df819bf019b2fa7647a07dd5cf19395  ./LICENSE
-a0d0c30e70f2053031e6ff725b9b339415fcca29a6111af9069575ac17fdce98  ./README.md
+01cc172c1ce98cc672b11ead27cd4136bb1a169b2edc9d4870ba6356f274a97f  ./README.md
 7f3c669fdce0b058b5e7e6be2189fe851aed47d42b85e041c20a4fb3cfe163fe  ./assets/dolphinbench-card.png
 1f6cf959ec7d3bc91785feeb096014156aea72fd137c67021915eb70047e6e1f  ./charts/charts.py
 9d058fd606f66b86bb69a36a6d6a8f8ae178374d27f8754eab76f1b04cb4e012  ./charts/sawm-flower.svg
@@ -9,12 +9,12 @@ ed3dad4e1fb2b0bc762708cea130ecb127f1ce9e4eb2956ce4169add5fb33ac1  ./comparison/h
 cec24f5689a6ea783db9f96813f327c88415f859f6b17e2d0c1210bd1508b84a  ./comparison/mem0.json
 31a88fb694e75c004241dc1caa7fef8ca7b4ea70582fc3410e7a34b048209cf1  ./comparison/pastdev.json
 dfe67ed3f24ab6c4592c86fb808eb506bdfade6378fd34ae4efc75760e5e3e00  ./comparison/supermemory.json
-1f568d936dd40de14e80a6fbf9a9e944f13a477afff9a9f67c165f1f2bad7e42  ./results/alex.csv
-b3d8de3c022298c5c00b29d4e765cb0a94af7863da87c25cf7a74c337e52563f  ./results/first-pass/alex.csv
-4b8cd83388a27d3099fb39c6524de06ce32075314f37403f2dd685a335954083  ./results/first-pass/morgan.csv
-2edd07236bdfab0840783f7ec37edc4b031aecb0d15b7ef0f1a730d274c256b8  ./results/first-pass/riley.csv
-8b424c0b5feb9237000ac16e0193fa04a166d197885e2ecfa393269f3f25d806  ./results/first-pass/summary.json
-b83db8636888b1c87b0d17f72dcfd91555d06bcafdff88f56aa3d8664ad7dba1  ./results/morgan.csv
-855d8ac3804cabcd384823aff5a6463a8476d672bda60cb0c3891470229745e3  ./results/riley.csv
-382ecc4b014b59027365ed9beb6fbf2ae101d42640260aaba15c29447e563bbd  ./results/summary.json
+9a152601905a33b09e4ff9152146d25c75bc545b70c927e984a4496f29693408  ./results/alex.csv
+5bba8dc5f95da85020dcf0732ae05ddf42ae3abeea2c0a88f17a91c152857f1b  ./results/first-pass/alex.csv
+5cfa3413aab9e9546f0fbac376177151756f2bd1fb348db1069b9bdc2229cebf  ./results/first-pass/morgan.csv
+bf6fcfc717e5851344c62915c7e8002a093a45e75e0521230d0372d34d6bccf3  ./results/first-pass/riley.csv
+b52212e69cf61abba8b8d806f8713f0d7b057e1fd848d6d2cf7b3dddd8ca1794  ./results/first-pass/summary.json
+3eefd099307307bc9b7f3cb10d5bfdd69e436614ba6ae0c3e476bd56d90c94c3  ./results/morgan.csv
+1d3d37988ac841af7f9620b7809fc2c3d14e62186cf0f57dbcf29aa6eeba27b7  ./results/riley.csv
+9899aed9505cc0e5527c196a22fd3b7ab6f577623250b6a35a45d5da700fc728  ./results/summary.json
 55af8ed287a0080408218f454339554d03d4439ca9901f07185e1c3259e202a5  ./scripts/rescore.py
