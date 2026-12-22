@@ -59,7 +59,7 @@ def card():
             o.append(f'<rect x="{x}" y="{yb}" width="{w:.1f}" height="{bh}" rx="6" fill="url(#{"moi" if ours else "eux"})"/>')
             o.append(f'<text x="{x+w+10:.1f}" y="{yb+27}" class="val{" moi" if ours else ""}">{100*v/n:.0f}% ({v})</text>')
     p = S["comparison"]["past.dev"]
-    notes = ["Tests passed (share in each column). Hermes Agent 0.21.0, GPT 5.6 Luna at high reasoning, judge GPT 5.6 Sol. One run per row.",
+    notes = [f"Tests passed (share in each column). Hermes Agent 0.21.0, GPT 5.6 Luna at high reasoning, judge GPT 5.6 Sol. Basira: second of two passes (first: {S['first_pass']['passed']}).",
              f"Self-run rows were not verified by DolphinBench. Basira vs past.dev: {p['basira_only']} vs {p['other_only']} tests won alone, p = {p['mcnemar_exact_p']:.2f}, not significant.",
              "Source: github.com/SAWM-io/basira-dolphinbench · official rows: github.com/mem0ai/dolphinbench (commit 81cb6f8)"]
     for k, t in enumerate(notes):

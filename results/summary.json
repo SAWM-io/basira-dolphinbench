@@ -4,6 +4,9 @@
   "harness": "Hermes Agent 0.21.0",
   "agent_model": "gpt-5.6-luna, reasoning effort high",
   "judge_model": "gpt-5.6-sol, reasoning effort medium",
+  "pass": "second",
+  "dates": "22 December 2026",
+  "automatic_recall_limit": 320,
   "personas": {
     "morgan": {
       "passed": 172,
@@ -13,42 +16,42 @@
         90.1
       ],
       "agent_usd_ingestion": 74.27,
-      "agent_usd_tests": 19.03,
-      "median_test_latency_s": 42.4
+      "agent_usd_tests": 24.24,
+      "median_test_latency_s": 67.4
     },
     "alex": {
-      "passed": 164,
+      "passed": 168,
       "tests": 200,
       "wilson_95": [
-        76.1,
-        86.7
+        78.3,
+        88.4
       ],
       "agent_usd_ingestion": 294.58,
-      "agent_usd_tests": 17.86,
-      "median_test_latency_s": 48.0
+      "agent_usd_tests": 21.77,
+      "median_test_latency_s": 75.5
     },
     "riley": {
-      "passed": 160,
+      "passed": 165,
       "tests": 200,
       "wilson_95": [
-        73.9,
-        85.0
+        76.6,
+        87.1
       ],
       "agent_usd_ingestion": 356.82,
-      "agent_usd_tests": 19.27,
-      "median_test_latency_s": 56.2
+      "agent_usd_tests": 27.15,
+      "median_test_latency_s": 85.6
     }
   },
-  "passed": 496,
+  "passed": 505,
   "tests": 600,
   "wilson_95": [
-    79.4,
-    85.5
+    81.0,
+    86.9
   ],
   "agent_usd_ingestion": 725.67,
-  "agent_usd_tests": 56.16,
-  "agent_usd_total": 781.84,
-  "median_test_latency_s": 48.9,
+  "agent_usd_tests": 73.15,
+  "agent_usd_total": 798.82,
+  "median_test_latency_s": 75.6,
   "comparison": {
     "past.dev": {
       "run_by": "past.dev",
@@ -61,9 +64,9 @@
         "riley": 169
       },
       "passed": 490,
-      "basira_only": 57,
-      "other_only": 51,
-      "mcnemar_exact_p": 0.630634
+      "basira_only": 62,
+      "other_only": 47,
+      "mcnemar_exact_p": 0.179671
     },
     "Mem0": {
       "run_by": "Mem0 (official)",
@@ -76,8 +79,8 @@
         "riley": 136
       },
       "passed": 424,
-      "basira_only": 113,
-      "other_only": 41,
+      "basira_only": 118,
+      "other_only": 37,
       "mcnemar_exact_p": 0.0
     },
     "Hindsight": {
@@ -91,8 +94,8 @@
         "riley": 146
       },
       "passed": 417,
-      "basira_only": 124,
-      "other_only": 45,
+      "basira_only": 134,
+      "other_only": 46,
       "mcnemar_exact_p": 0.0
     },
     "Honcho": {
@@ -106,8 +109,8 @@
         "riley": 147
       },
       "passed": 411,
-      "basira_only": 125,
-      "other_only": 40,
+      "basira_only": 128,
+      "other_only": 34,
       "mcnemar_exact_p": 0.0
     },
     "Hermes built-in": {
@@ -121,8 +124,8 @@
         "riley": 152
       },
       "passed": 394,
-      "basira_only": 139,
-      "other_only": 37,
+      "basira_only": 145,
+      "other_only": 34,
       "mcnemar_exact_p": 0.0
     },
     "Supermemory": {
@@ -136,9 +139,21 @@
         "riley": 119
       },
       "passed": 355,
-      "basira_only": 177,
-      "other_only": 36,
+      "basira_only": 181,
+      "other_only": 31,
       "mcnemar_exact_p": 0.0
     }
+  },
+  "first_pass": {
+    "passed": 496,
+    "personas": {
+      "morgan": 172,
+      "alex": 164,
+      "riley": 160
+    },
+    "second_only": 36,
+    "first_only": 27,
+    "both_passed": 469,
+    "mcnemar_exact_p": 0.313503
   }
 }
